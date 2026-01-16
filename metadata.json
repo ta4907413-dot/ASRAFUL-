@@ -1,0 +1,8 @@
+{
+  "name": "CreatorPilot AI",
+  "description": "An all-in-one AI-powered creator studio for generating documentary scripts, SEO metadata, high-quality thumbnails, and managing YouTube upload workflows.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
